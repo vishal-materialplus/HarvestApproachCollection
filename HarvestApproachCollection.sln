@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HarvestApproachCollection", "HarvestApproachCollection\HarvestApproachCollection.csproj", "{9AA2EFFD-B5C1-45D7-B6C7-937DBCA94174}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CycleTLS", "CycleTLS\CycleTLS.csproj", "{22B21948-4161-42BC-BE96-C56C912F1802}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CycleTLS.HttpClient", "CycleTLS.HttpClient\CycleTLS.HttpClient.csproj", "{AECDD38A-BCCD-480F-8610-369200FAD6DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CycleTLS.RestSharp", "CycleTLS.RestSharp\CycleTLS.RestSharp.csproj", "{CC093527-42E0-4BC8-91A7-40585453B5F2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AA2EFFD-B5C1-45D7-B6C7-937DBCA94174}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AA2EFFD-B5C1-45D7-B6C7-937DBCA94174}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AA2EFFD-B5C1-45D7-B6C7-937DBCA94174}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AA2EFFD-B5C1-45D7-B6C7-937DBCA94174}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22B21948-4161-42BC-BE96-C56C912F1802}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22B21948-4161-42BC-BE96-C56C912F1802}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22B21948-4161-42BC-BE96-C56C912F1802}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22B21948-4161-42BC-BE96-C56C912F1802}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AECDD38A-BCCD-480F-8610-369200FAD6DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AECDD38A-BCCD-480F-8610-369200FAD6DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AECDD38A-BCCD-480F-8610-369200FAD6DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AECDD38A-BCCD-480F-8610-369200FAD6DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC093527-42E0-4BC8-91A7-40585453B5F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC093527-42E0-4BC8-91A7-40585453B5F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC093527-42E0-4BC8-91A7-40585453B5F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC093527-42E0-4BC8-91A7-40585453B5F2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {08E6A554-9154-4607-99B2-9A525B7F68F5}
+	EndGlobalSection
+EndGlobal
